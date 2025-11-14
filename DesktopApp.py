@@ -8,17 +8,6 @@ from PIL import Image, ImageTk
 
 fenetre = tk.Tk()
 fenetre.title("Location d'appartement")
-background_image = Image.open("background.jpg") # Open and download the image
-background_image = background_image.resize((1300, 690), Image.Resampling.LANCZOS)  
-bg_image = ImageTk.PhotoImage(background_image) 
-
-
-label_background = tk.Label(fenetre, image=bg_image)
-label_background.place(relwidth=1, relheight=1) 
-
-
-label_background.configure(image=bg_image) 
-label_background.image = bg_image 
 
 fenetre.geometry("1300x695")
 
@@ -824,6 +813,7 @@ ButtomLabel = tk.Label(fenetre,
 ButtomLabel.grid(row=13, column=0,columnspan=4)
 
 fenetre.mainloop()
+
 
 
 
